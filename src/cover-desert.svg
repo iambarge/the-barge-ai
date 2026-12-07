@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2A12B"/><stop offset="0.5" stop-color="#F06A28"/><stop offset="1" stop-color="#D9442A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#22305A"/></pattern></defs>
+<rect width="640" height="360" rx="18" fill="#17213F"/>
+<rect width="640" height="360" rx="18" fill="url(#dots)"/>
+<rect x="36" y="36" width="306.8" height="32" rx="16" fill="none" stroke="#F06A28" stroke-width="2"/>
+<text x="52" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#F2A12B">CAPTAIN'S LOG · D|AIR®</text>
+<text x="36" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">D|air® Desert One</text>
+<text x="36" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA6C4">First Dainese airbag at the Dakar 2025</text>
+<g transform="translate(380,60)"><circle cx="160" cy="65" r="36" fill="#F2A12B"/>
+<path d="M0,170 C50,120 90,120 140,165 S210,150 230,140 L230,230 L0,230Z" fill="#F06A28" opacity="0.9"/>
+<path d="M0,205 C60,170 120,175 170,200 S220,195 230,190 L230,230 L0,230Z" fill="#D9442A"/></g>
+<path d="M0,342 L640,342 L640,342 Q640,360 622,360 L18,360 Q0,360 0,342Z" fill="url(#g)"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2A12B"/><stop offset="0.5" stop-color="#F06A28"/><stop offset="1" stop-color="#D9442A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#22305A"/></pattern></defs>
+<rect width="640" height="360" rx="18" fill="#17213F"/>
+<rect width="640" height="360" rx="18" fill="url(#dots)"/>
+<rect x="36" y="36" width="232.4" height="32" rx="16" fill="none" stroke="#F06A28" stroke-width="2"/>
+<text x="52" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#F2A12B">MACHINE LEARNING</text>
+<text x="36" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">AutoSS: Deep</text><text x="36" y="160" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Learning Soft</text><text x="36" y="202" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Sensor</text>
+<text x="36" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA6C4">Autoencoders · dilated convs · IEEE</text>
+<g transform="translate(380,60)"><polygon points="20,40 90,75 90,145 20,180" fill="#F2A12B" opacity="0.9"/>
+<polygon points="130,75 200,40 200,180 130,145" fill="#D9442A" opacity="0.9"/>
+<rect x="96" y="95" width="28" height="30" rx="4" fill="#F06A28"/>
+<path d="M0,215 L25,200 L45,225 L70,190 L95,220 L120,195 L145,215 L170,185 L195,210 L220,200" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#9AA6C4" stroke-width="4"/></g>
+<path d="M0,342 L640,342 L640,342 Q640,360 622,360 L18,360 Q0,360 0,342Z" fill="url(#g)"/>
+</svg>
