@@ -1,74 +1,103 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="src/the_barge_AI_project_light.png">
+  <img alt="THE BARGE: an AI project" src="src/the_barge_AI_project_dark.png" width="100%">
+</picture>
+
 # :ship: THE BARGE
 **THE BARGE** is a portfolio repository for all the AI related projects I have done for academic, professional, self-learning and hobby purposes.
 
 I'm an Automation Engineer by training, an AI Engineer by trade and, these days, a Tech Manager at Dainese. Along the way I had the opportunity to practice different sub-fields of Artificial Intelligence, from the lab bench to products on the market. Therefore, **THE BARGE** is arranged in different *decks*:
-- [**Machine Learning Projects**](#machine-learning-projects)
-- [**Computer Vision Projects**](#computer-vision-projects)
-- [**Autonomous Systems Projects**](#autonomous-systems-projects)
-- [**Captain's Log**](#compass-captains-log): the industrial projects I worked on or led
 
-If you have any question on the featured projects or if you are interested in activating a collaboration do not hesitate to write me at bargellesi.n@gmail.com or on [<img src="https://raw.githubusercontent.com/iambarge/iambarge/main/src/linkedin_icon.png" width="16" height="16">](https://www.linkedin.com/in/nicolo-bargellesi/).
+| Deck | What's on board |
+|:--|:--|
+| 🧪 [**Research Decks**](#-research-decks) | Machine Learning, Computer Vision and Autonomous Systems projects, with code and papers |
+| 🧭 [**Captain's Log**](#-captains-log) | The industrial projects I worked on or led. No public code, but plenty of stories |
 
 ### :whale: Welcome on board!
 
+## 🧪 Research Decks
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="src/the_barge_AI_project_light.png">
-  <img alt="The Barge AI" src="src/the_barge_AI_project_dark.png">
-</picture>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/iambarge/GR-project"><img src="src/cover-gesture.svg" width="100%" alt="Hand Gesture Recognition"></a>
+<h3><a href="https://github.com/iambarge/GR-project">A Random Forest-based Approach for Hand Gesture Recognition</a></h3>
+Gesture Recognition has a prominent importance in smart environment and home automation. Here a Random Forest recognises hand gestures starting from wireless wearable motion capture data.
+<br><br>
+<img src="src/chip-matlab.svg" height="28" alt="MATLAB"> <img src="src/chip-code.svg" height="28" alt="Code Repo"> <img src="src/chip-paper.svg" height="28" alt="Paper Published">
+</td>
+<td width="50%" valign="top">
+<a href="https://ieeexplore.ieee.org/document/9461648"><img src="src/cover-autoss.svg" width="100%" alt="AutoSS"></a>
+<h3><a href="https://ieeexplore.ieee.org/document/9461648">AutoSS: A Deep Learning-Based Soft Sensor for Handling Time-Series Input Data</a></h3>
+By exploiting autoencoders, dilated convolutions and an ad-hoc defined architecture, AutoSS develops effective soft sensing modules without any kind of human intervention, even with time-series input data.
+<br><br>
+<img src="src/chip-python.svg" height="28" alt="Python"> <img src="src/chip-keras.svg" height="28" alt="Keras"> <img src="src/chip-ieee.svg" height="28" alt="Paper IEEE Xplore">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/iambarge/CV-coins-project"><img src="src/cover-coins.svg" width="100%" alt="Coin Detection and Classification"></a>
+<h3><a href="https://github.com/iambarge/CV-coins-project">Coin Detection and Classification using CV-based Strategies</a></h3>
+Coin recognition can significantly enhance vending machines, pay phone systems and coin counting machines. This detector finds and classifies Euro coins in images, purely relying on CV frameworks.
+<br><br>
+<img src="src/chip-cpp.svg" height="28" alt="C++"> <img src="src/chip-opencv.svg" height="28" alt="OpenCV"> <img src="src/chip-code.svg" height="28" alt="Code Repo">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/iambarge/NC4MAS-security-drones-project"><img src="src/cover-drones.svg" width="100%" alt="UAV Interactive Surveillance"></a>
+<h3><a href="https://github.com/iambarge/NC4MAS-security-drones-project">Interactive Surveillance Using a UAV Mounted Camera Network</a></h3>
+Mounting cameras on Unmanned Aerial Vehicles (UAVs) takes Multi-Camera surveillance systems to a whole new level. This project solves the Interactive Surveillance problem with multiple UAV mounted cameras.
+<br><br>
+<img src="src/chip-matlab.svg" height="28" alt="MATLAB"> <img src="src/chip-code.svg" height="28" alt="Code Repo">
+</td>
+</tr>
+</table>
 
-## Machine Learning Projects
-<img align="left" width="270" height="175" src="https://raw.githubusercontent.com/iambarge/GR-project/main/src/tracce3D.png"> **[A Random Forest-based Approach for Hand Gesture recognition](https://github.com/iambarge/GR-project)** \
-![](https://img.shields.io/badge/Code-MATLAB-informational?style=flat&logo=matrix&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Paper-Published-informational?style=flat&logo=readthedocs&logoColor=white&color=orange)
-
-Gesture Recognition has a prominent importance in smart environment and home automation. In this project we propose a Random Forest-based approach for hand Gesture Recognition starting from wireless wearable motion capture data.
-
-##
-
-<img align="left" width="270" height="175" src="src/AutoSS.png"> **[AutoSS: A Deep Learning-Based Soft Sensor for Handling Time-Series Input Data](https://ieeexplore.ieee.org/document/9461648)** \
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-Keras-informational?style=flat&logo=keras&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Paper-IEEE-informational?style=flat&logo=ieee&logoColor=white&color=orange)
-
-By exploiting autoencoders, dilated convolutions and an ad-hoc defined architecture, AutoSS allows to develop effective soft sensing modules without any kind of human intervention, even with time-series input data. *The link opens the paper on IEEE Xplore.*
-
-##
-
-## Computer Vision Projects
-<img align="left" width="270" height="175" src="https://raw.githubusercontent.com/iambarge/CV-coins-project/main/data/img2.jpg"> **[Coin Detection and Classification using CV-based Strategies](https://github.com/iambarge/CV-coins-project)** \
-![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=c&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-OpenCV-informational?style=flat&logo=opencv&logoColor=white&color=orange)
-
-Coin identification and recognition can significantly enhance the functions of vending machines, pay phone systems and coin counting machines. The primary purpose of this project is to develop a detector capable of finding and classifying Euro coins in images purely relying on CV frameworks.
-
-##
-
-## Autonomous Systems Projects
-<img align="left" width="270" height="175" src="https://raw.githubusercontent.com/iambarge/NC4MAS-security-drones-project/main/src/swarm-drones.jpg"> **[Interactive Surveillance Using a UAV Mounted Camera Network](https://github.com/iambarge/NC4MAS-security-drones-project)** \
-![](https://img.shields.io/badge/Code-MATLAB-informational?style=flat&logo=matrix&logoColor=white&color=orange)
-
-The possibility to mount cameras on Unmanned Aerial Vehicles (UAVs) may extend the capabilities of Multi-Camera surveillance systems to a whole new level. This project aims to find a solution to the Interactive Surveillance problem using multiple UAV mounted cameras.
-
-##
-
-## :compass: Captain's Log
+## 🧭 Captain's Log
 Industrial projects can't sail out of port with their code, but they're too good to leave out. Here is the cargo I'm proudest of.
 
-**🪂 Dainese D|air® (2021 – today)**
-![](https://img.shields.io/badge/AI-Edge_AI_&_TinyML-informational?style=flat&logo=tensorflow&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Role-Tech_Lead_&_PM-informational?style=flat&logo=target&logoColor=white&color=orange)
+**🪂 Dainese D|air® · 2021 – today.** As AI Algorithms Engineer & Tech Team Leader, I was responsible for the Machine Learning, Deep Learning and Reinforcement Learning algorithms of the D|air® airbag platforms, from data analysis to deployment on the product (MLOps, TinyML, Edge AI). Since 2026 I coordinate the Electronics department.
 
-As AI Algorithms Engineer & Tech Team Leader, I was responsible for the Machine Learning, Deep Learning and Reinforcement Learning algorithms of the D|air® airbag platforms, from data analysis to deployment on the product. Since 2026 I coordinate the Electronics department.
-- **D|air® Bike**: the world's first airbag designed specifically for Downhill. I led ideation, development and testing.
-- **D|air® Desert One**: the first Dainese airbag to race successfully at the Dakar 2025. I led its development.
-- **D|air® Ski 2.0**: better crash detection for Downhill and Super-G races in the World Cup.
-- **D|air® 2025 lineup**: multi-scenario algorithms and a new usage-condition identification system for the Smart Air module and the third-generation D|air Racing suits.
-
-**🫧 Electrolux WM SoftSensor (2020 – 2021)**
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-TensorFlow-informational?style=flat&logo=tensorflow&logoColor=white&color=orange)
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="src/cover-bike.svg" width="100%" alt="D|air Bike">
+<h3>D|air® Bike</h3>
+The world's first airbag designed specifically for Downhill. I led its ideation, development and testing, opening new frontiers for safety in extreme sports.
+</td>
+<td width="50%" valign="top">
+<img src="src/cover-desert.svg" width="100%" alt="D|air Desert One">
+<h3>D|air® Desert One</h3>
+The first Dainese airbag to compete, successfully, at the Dakar 2025. I led its development and the race proved the technology in extreme conditions.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="src/cover-ski.svg" width="100%" alt="D|air Ski 2.0">
+<h3>D|air® Ski 2.0</h3>
+Better crash detection for Downhill and Super-G races, making World Cup athletes safer at full speed.
+</td>
+<td width="50%" valign="top">
+<img src="src/cover-lineup.svg" width="100%" alt="D|air 2025 lineup">
+<h3>D|air® 2025 Lineup</h3>
+Multi-scenario algorithms and a new usage-condition identification system for the Smart Air module and the third generation of D|air® Racing suits.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="src/cover-electrolux.svg" width="100%" alt="Electrolux WM SoftSensor">
+</td>
+<td width="50%" valign="top">
+<h3>🫧 Electrolux WM SoftSensor · 2020 – 2021</h3>
 During my Master's thesis and a post-graduate research grant with the Electrolux R&D team, I developed ML/DL soft sensors and self-commissioning systems for home appliances. The models were integrated into Electrolux software, helping reduce consumption and operating costs.
+<br><br>
+<img src="src/chip-python.svg" height="28" alt="Python"> <img src="src/chip-tensorflow.svg" height="28" alt="TensorFlow"> <img src="src/chip-keras.svg" height="28" alt="Keras">
+</td>
+</tr>
+</table>
 
-##
+---
+
+<p align="center">
+  Questions on the projects, or a collaboration in mind? Write me at <a href="mailto:bargellesi.n@gmail.com">bargellesi.n@gmail.com</a> or on <a href="https://www.linkedin.com/in/nicolo-bargellesi/">LinkedIn</a>.<br>
+  <sub>Back to <a href="https://github.com/iambarge">@iambarge</a> · ⚓</sub>
+</p>
