@@ -89,9 +89,9 @@ Multi-scenario algorithms and a new usage-condition identification system for th
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://apps.apple.com/us/app/dainese-d-air/id6469299334"><img src="src/cover-app.svg" width="100%" alt="D|air App"></a>
-<h3><a href="https://apps.apple.com/us/app/dainese-d-air/id6469299334">D|air® App</a></h3>
-I led the development and release of the companion app for the latest D|air® garments: your airbag status (and more) directly from the phone.
+<a href="https://www.dainese.com/airbag-d-air/smart-go-everyday-motorcycle-airbag.html"><img src="src/cover-app.svg" width="100%" alt="D|air App and Smart GO"></a>
+<h3><a href="https://www.dainese.com/airbag-d-air/smart-go-everyday-motorcycle-airbag.html">D|air® App × Smart GO</a></h3>
+My team built the app side of Dainese Smart GO, a revolution in airbag technology: a vest with no battery of its own, powered by the rider's smartphone or a power bank and activated and controlled through the D|air® App over Bluetooth. The same app manages the latest D|air® garments: first activation, battery and airbag status, riding modes and firmware updates.
 </td>
 <td width="50%" valign="top">
 <img src="src/cover-electrolux.svg" width="100%" alt="Electrolux WM SoftSensor">
