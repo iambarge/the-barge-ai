@@ -65,8 +65,8 @@ Industrial projects can't sail out of port with their code, but they're too good
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="src/cover-bike.svg" width="100%" alt="D|air Bike">
-<h3>D|air® Bike</h3>
+<a href="https://www.dainese.com/it/it/demonerosso/bici/dainese-d-air-bike-sistema-airbag-downhill/652904928.html"><img src="src/cover-bike.svg" width="100%" alt="D|air Bike"></a>
+<h3><a href="https://www.dainese.com/it/it/demonerosso/bici/dainese-d-air-bike-sistema-airbag-downhill/652904928.html">D|air® Bike</a></h3>
 The world's first airbag designed specifically for Downhill. I led its ideation, development and testing, opening new frontiers for safety in extreme sports.
 </td>
 <td width="50%" valign="top">
