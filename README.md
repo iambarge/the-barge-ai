@@ -13,7 +13,12 @@ I'm an Automation Engineer by training, an AI Engineer by trade and, these days,
 | 🧪 [**Research Decks**](#-research-decks) | Machine Learning, Computer Vision and Autonomous Systems projects, with code and papers |
 | 🧭 [**Captain's Log**](#-captains-log) | The industrial projects I worked on or led. No public code, but plenty of stories |
 
-### :whale: Welcome on board!
+---
+
+<h2 align="center">🐋 &nbsp;Welcome on board!&nbsp; ⚓</h2>
+<p align="center"><sub>Pick a deck below and start exploring</sub></p>
+
+---
 
 ## 🧪 Research Decks
 
@@ -72,9 +77,9 @@ The first Dainese airbag to compete, successfully, at the Dakar 2025. I led its 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="src/cover-ski.svg" width="100%" alt="D|air Ski 2.0">
-<h3>D|air® Ski 2.0</h3>
-Better crash detection for Downhill and Super-G races, making World Cup athletes safer at full speed.
+<img src="src/cover-olympics.svg" width="100%" alt="D|air Ski at Milano Cortina 2026">
+<h3>D|air® Ski · Milano Cortina 2026</h3>
+At the Winter Olympics, more than 90% of speed-event athletes raced with D|air® Ski. A milestone for the system whose crash detection I improved for Downhill and Super-G with D|air® Ski 2.0.
 </td>
 <td width="50%" valign="top">
 <img src="src/cover-lineup.svg" width="100%" alt="D|air 2025 lineup">
@@ -84,13 +89,14 @@ Multi-scenario algorithms and a new usage-condition identification system for th
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="src/cover-electrolux.svg" width="100%" alt="Electrolux WM SoftSensor">
+<a href="https://apps.apple.com/us/app/dainese-d-air/id6469299334"><img src="src/cover-app.svg" width="100%" alt="D|air App"></a>
+<h3><a href="https://apps.apple.com/us/app/dainese-d-air/id6469299334">D|air® App</a></h3>
+I led the development and release of the companion app for the latest D|air® garments: your airbag status (and more) directly from the phone.
 </td>
 <td width="50%" valign="top">
-<h3>🫧 Electrolux WM SoftSensor · 2020 – 2021</h3>
-During my Master's thesis and a post-graduate research grant with the Electrolux R&D team, I developed ML/DL soft sensors and self-commissioning systems for home appliances. The models were integrated into Electrolux software, helping reduce consumption and operating costs.
-<br><br>
-<img src="src/chip-python.svg" height="28" alt="Python"> <img src="src/chip-tensorflow.svg" height="28" alt="TensorFlow"> <img src="src/chip-keras.svg" height="28" alt="Keras">
+<img src="src/cover-electrolux.svg" width="100%" alt="Electrolux WM SoftSensor">
+<h3>Electrolux WM SoftSensor</h3>
+From 2020 to 2021, during my Master's thesis and a post-graduate research grant with the Electrolux R&D team, I developed ML/DL soft sensors and self-commissioning systems for home appliances. The models were integrated into Electrolux software, helping reduce consumption and operating costs.
 </td>
 </tr>
 </table>
