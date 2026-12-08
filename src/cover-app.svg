@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2A12B"/><stop offset="0.5" stop-color="#F06A28"/><stop offset="1" stop-color="#D9442A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#22305A"/></pattern></defs>
+<rect width="640" height="360" rx="18" fill="#17213F"/>
+<rect width="640" height="360" rx="18" fill="url(#dots)"/>
+<rect x="36" y="36" width="306.8" height="32" rx="16" fill="none" stroke="#F06A28" stroke-width="2"/>
+<text x="52" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#F2A12B">CAPTAIN'S LOG · D|AIR®</text>
+<text x="36" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">D|air® App</text>
+<text x="36" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA6C4">Setup, status and updates for D|air® garments</text>
+<g transform="translate(380,60)"><rect x="60" y="0" width="110" height="215" rx="18" fill="none" stroke="#9AA6C4" stroke-width="6"/>
+<rect x="98" y="12" width="34" height="6" rx="3" fill="#9AA6C4"/>
+<rect x="80" y="40" width="70" height="34" rx="6" fill="none" stroke="#F2A12B" stroke-width="5"/>
+<rect x="86" y="46" width="44" height="22" rx="2" fill="#F2A12B"/><rect x="152" y="51" width="5" height="12" rx="2" fill="#F2A12B"/>
+<rect x="80" y="92" width="70" height="14" rx="7" fill="#F06A28"/>
+<rect x="80" y="116" width="48" height="14" rx="7" fill="#F06A28" opacity="0.6"/>
+<circle cx="115" cy="170" r="22" fill="none" stroke="#D9442A" stroke-width="6"/>
+<path d="M115,152 L115,170" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9442A" stroke-width="6"/></g>
+<path d="M0,342 L640,342 L640,342 Q640,360 622,360 L18,360 Q0,360 0,342Z" fill="url(#g)"/>
+</svg>
